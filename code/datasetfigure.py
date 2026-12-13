@@ -9,7 +9,7 @@ CLASS_NAMES = ["T-shirt/top", "Trouser", "Pullover", "Dress", "Coat",
 def plot_class_examples(x_train, y_train, seed=2026, path="fig_examples.pdf"):
     """x_train: (N, 28, 28) or (N, 784) raw pixels 0-255, y_train: (N,) labels 0-9."""
     rng = np.random.default_rng(seed)
-    fig, axes = plt.subplots(2, 5, figsize=(3.4, 1.8))s
+    fig, axes = plt.subplots(2, 5, figsize=(3.4, 1.8))
     for k, ax in enumerate(axes.flat):
         idx = rng.choice(np.flatnonzero(y_train == k))
         ax.imshow(x_train[idx].reshape(28, 28), cmap="gray_r", vmin=0, vmax=255)
