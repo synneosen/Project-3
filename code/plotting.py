@@ -2,6 +2,7 @@ import matplotlib.pyplot as plt
 import seaborn as sns
 from data import CLASS_NAMES
 
+# LLM-assisted: An LLM was used to generate snippets for the plotting functions.
 def plot_heatmap(values, x_labels, y_labels, x_name, y_name, title="", fmt=".3f", ax=None, vmin=None, vmax=None, cbar=True):
     ax = ax if ax is not None else plt.gca()
     sns.heatmap(values, annot=True, fmt=fmt, xticklabels=x_labels,
