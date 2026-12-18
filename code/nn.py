@@ -1,6 +1,7 @@
 """
 FFNN
 """
+# Reused from Project 2.
 
 import numpy as np
 from sklearn.model_selection import StratifiedKFold

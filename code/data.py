@@ -2,6 +2,9 @@ import numpy as np
 from sklearn.model_selection import train_test_split
 from tensorflow.keras.datasets import fashion_mnist
 
+# Adapted from Project 2. LLM-assisted (GitHub Copilot and Claude): an LLM was used for the
+# Fashion-MNIST data loading. All generated code was reviewed and integrated by the authors.
+
 seed = 2026
 
 CLASS_NAMES = [

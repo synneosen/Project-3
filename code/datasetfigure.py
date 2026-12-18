@@ -1,5 +1,4 @@
-# LLM-assisted: An LLM was used to generate code for the dataset figure.
-
+# LLM-assisted (GitHub Copilot and Claude): an LLM was used to generate code for the dataset figure.
 import numpy as np
 import matplotlib.pyplot as plt
 
